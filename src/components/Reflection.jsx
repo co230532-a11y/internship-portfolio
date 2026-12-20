@@ -8,7 +8,8 @@ function Reflection() {
 
   const titles = {
     3: "Risk Assessment",
-    4: "Information Security Audit"
+    4: "Information Security Audit",
+    5: "Digital Citizenship"
   };
   const getTitle = (tab) => titles[tab] || `Reflection ${tab}`;
 
